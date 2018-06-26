@@ -1,7 +1,7 @@
 Install Contrail with ansible
 
 * These steps are for Centos 7.4 and higher
-  Note : you need not install k8s seperately, this deployer installs it for you
+*  Note : you need not install k8s seperately, this deployer installs it for you
 
 * Install required/useful tools
 ```
