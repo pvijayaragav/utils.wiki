@@ -95,7 +95,7 @@ contrail_configuration:
   CONTROLLER_NODES: 20.1.1.1
   PHYSICAL_INTERFACE: ens2f0
   VROUTER_GATEWAY: 20.1.1.254
-
+```
 * Turn swap off:
 ``` 
 swapoff -a
