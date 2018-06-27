@@ -22,7 +22,7 @@ cd ~/go/src/k8s.io/perf-tests/network/benchmark/netperf
 go run launch.go -kubeConfig ~/.kube/config 
 ```
  
-* This create the netperf-latest.csv in the 
+* This creates the netperf-latest.csv in the following path
 ```
 ~/go/src/github.com/kubernetes/perf-tests/network/benchmark/netperf/ 
 ```
