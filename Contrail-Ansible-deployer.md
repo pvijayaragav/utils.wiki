@@ -51,6 +51,8 @@ contrail_configuration:
   CONTRAIL_VERSION: latest
   KUBERNETES_CLUSTER_PROJECT: {}
 ```
+* This sample is how you install contrail on 
+non default interface.
 ```
 Sample2 config/instances.yaml
 
